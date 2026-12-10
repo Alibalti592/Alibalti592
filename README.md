@@ -48,7 +48,7 @@ Flutter + Symfony app published on [Google Play](https://play.google.com/store/a
 | Project | Description | Stack |
 | --- | --- | --- |
 | [Hssan Delivery](https://github.com/Alibalti592/Hssan-Delivery) | Live delivery platform — API, admin dashboard, customer & courier app | Symfony · PostgreSQL · React · Flutter |
-| [Muslim Connect](https://github.com/Alibalti592/Muslim-Connect) | Debt & installment tracking app on Google Play (team project) | Flutter · Symfony · MySQL · Firebase |
+| [Muslim Connect](https://github.com/Alibalti592/elh-app) | Debt & installment tracking app on Google Play (team project) | Flutter · Symfony · MySQL · Firebase |
 | [Avocat-Connect](https://github.com/Alibalti592/Avocat-Connect) | Lawyer discovery app with OTP sign-in and maps | Symfony · React Native (Expo) |
 
 ## Skills
@@ -70,7 +70,7 @@ Flutter + Symfony app published on [Google Play](https://play.google.com/store/a
 ---
 
 <p align="center">
-  Open to junior mobile, backend or full-stack roles — remote or in Portugal.<br>
+  Open to junior mobile, backend or full-stack roles.<br>
   <a href="mailto:ali.balti19999@gmail.com">ali.balti19999@gmail.com</a> ·
   <a href="https://portfolio.ali-balti19999.workers.dev">portfolio.ali-balti19999.workers.dev</a>
 </p>
