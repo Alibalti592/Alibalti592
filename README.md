@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Junior Software Developer — Mobile (Flutter) &amp; Backend (Symfony)</strong><br>
-  Bizerte, Tunisia · Open to relocating to Portugal
+  Bizerte, Tunisia ·
 </p>
 
 <p align="center">
