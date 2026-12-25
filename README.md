@@ -1,76 +1,49 @@
 <h1 align="center">Ali Balti</h1>
 
 <p align="center">
-  <strong>Junior Software Developer — Mobile (Flutter) &amp; Backend (Symfony)</strong><br>
-  Bizerte, Tunisia ·
+  <strong>Junior Full-Stack &amp; Mobile Developer — Flutter · Symfony/PHP · React/TypeScript</strong><br>
+  Bizerte, Tunisia · Open to relocation (Germany / EU)
 </p>
 
 <p align="center">
   <a href="https://portfolio.ali-balti19999.workers.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=cloudflare&logoColor=5eead4"></a>
-  <a href="https://deliveryhassan.tn"><img alt="Live project: deliveryhassan.tn" src="https://img.shields.io/badge/Live%20project-deliveryhassan.tn-0d1117?style=for-the-badge&logo=googlechrome&logoColor=5eead4"></a>
+  <a href="https://www.linkedin.com/in/ali-balti-979875339"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=5eead4"></a>
+  <a href="https://deliveryhassan.tn"><img alt="Project: deliveryhassan.tn" src="https://img.shields.io/badge/Project-deliveryhassan.tn-0d1117?style=for-the-badge&logo=googlechrome&logoColor=5eead4"></a>
   <a href="mailto:ali.balti19999@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=5eead4"></a>
 </p>
 
 ---
 
-## About
+I build the mobile app, the REST API behind it and the pipeline that ships both, and I'd rather own a feature end to end than hand it off at the API boundary.
 
-Junior software developer with about two years of hands-on experience. I am currently the
-**sole developer of a live delivery platform**: a REST API, an admin dashboard and one Flutter
-app for customers and couriers. I own features end to end — backend, database, mobile,
-testing and deployment — and use AI coding tools (Claude) every day to write, review, test
-and debug code faster.
+**Now:** freelance sole developer of [Delivery Hassan](https://deliveryhassan.tn), a delivery platform for food, groceries, parcels and bill payments.
 
-## Experience
+- Symfony 7.4 / PHP 8.3 REST API on PostgreSQL, React/TypeScript admin dashboard and one Flutter app for customers and couriers
+- JWT with refresh tokens rotated on every use; a delivery-status state machine; idempotent order creation (a double tap never creates two orders)
+- Photo load time cut from **0.40 s to 0.14 s** with a Cloudflare Worker serving images from R2
+- **443 PHPUnit, 45 Playwright and 210 Flutter tests**, run by GitHub Actions on every pull request
 
-### Software Engineer (sole developer) — [Hssan Delivery](https://deliveryhassan.tn)
-*Aug 2026 – Present · Tunisia*
-
-Delivery platform for food, groceries, parcels and bill payments.
-
-- Built and run the **Symfony 7.4 / PHP 8.3** REST API on PostgreSQL with Doctrine (16 entities, 37 migrations)
-- Built the **React/TypeScript** admin dashboard
-- Built a single **Flutter** app serving both customers and couriers; tokens stored securely in Android Keystore and iOS Keychain
-- Secured auth with JWT and rotated refresh tokens; made order creation idempotent and safe under load with transactions and row locks
-- Cut photo load time from **0.40 s to 0.14 s** by serving images through a Cloudflare Worker and R2
-- Wrote **443 PHPUnit, 45 Playwright and 210 Flutter tests**; ship with Docker Compose on a VPS and GitHub Actions CI/CD
-
-### Full-Stack Developer (freelance, team project) — Muslim Connect
-*2025 – 2026 · Remote*
-
-Flutter + Symfony app published on [Google Play](https://play.google.com/store/apps/details?id=com.elh.app).
-
-- Built the debt-installment feature end to end: Flutter UI (Stacked architecture), Symfony API, MySQL
-- Implemented multipart file upload to Firebase Storage and push notifications with Firebase Cloud Messaging
+**Before:** freelance developer in the team behind **Muslim Connect**, a Flutter and Symfony app on [Google Play](https://play.google.com/store/apps/details?id=com.elh.app) (1,000+ downloads). I built the debt-instalment feature end to end: Symfony endpoint, Firebase Storage uploads, push notifications and the Flutter UI.
 
 ## Projects
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [Hssan Delivery](https://github.com/Alibalti592/Hssan-Delivery) | Live delivery platform — API, admin dashboard, customer & courier app | Symfony · PostgreSQL · React · Flutter |
-| [Muslim Connect](https://github.com/Alibalti592/elh-app) | Debt & installment tracking app on Google Play (team project) | Flutter · Symfony · MySQL · Firebase |
-| [Avocat-Connect](https://github.com/Alibalti592/Avocat-Connect) | Lawyer discovery app with OTP sign-in and maps | Symfony · React Native (Expo) |
+| Project | What it is | Stack | Link |
+| --- | --- | --- | --- |
+| **Delivery Hassan** | Delivery platform: API, admin dashboard, customer & courier app (sole developer) | Symfony · PostgreSQL · React · Flutter | [deliveryhassan.tn](https://deliveryhassan.tn) |
+| **Muslim Connect** | Debt & instalment tracking app, team project (1,000+ downloads) | Flutter · Symfony · MySQL · Firebase | [Google Play](https://play.google.com/store/apps/details?id=com.elh.app) |
+| **Avocat-Connect** | Lawyer search app with OTP sign-in and map search | React Native (Expo) · Symfony | — |
 
-## Skills
+## Stack
 
-| Area | Technologies |
-| --- | --- |
-| **Mobile** | Flutter, Dart (Stacked architecture), React Native (Expo), iOS & Android releases, Firebase Cloud Messaging & Storage |
-| **Backend & APIs** | PHP 8.3, Symfony 7.4, REST APIs, JWT with rotated refresh tokens, third-party integrations, Python (fundamentals) |
-| **Databases** | PostgreSQL, MySQL, Doctrine ORM & migrations, SQL, transactions & row locks |
-| **Frontend** | React, TypeScript, JavaScript (admin dashboards) |
-| **Testing & DevOps** | PHPUnit, Playwright, Flutter tests, Docker Compose, GitHub Actions CI/CD, Cloudflare Workers & R2, Git |
-| **AI-assisted development** | Claude for daily coding, code review, test writing, debugging and documentation |
-
-## Education & Languages
-
-- **Bachelor's (Licence) in Software Engineering and Information Systems (GLSI)** — University of Carthage, 2024
-- Arabic (native) · English (professional, IELTS 6.5) · French (professional)
+**Mobile:** Flutter / Dart (Stacked architecture), React Native (Expo), Firebase Cloud Messaging & Storage
+**Backend:** PHP 8.3, Symfony 7.4, Doctrine, REST APIs, JWT, PostgreSQL, MySQL
+**Frontend:** React, TypeScript, JavaScript
+**Testing & DevOps:** PHPUnit, Playwright, Flutter tests, Docker, GitHub Actions, Cloudflare Workers & R2
+**Workflow:** Git & pull requests, AI-assisted development (Claude)
 
 ---
 
 <p align="center">
-  Open to junior mobile, backend or full-stack roles.<br>
-  <a href="mailto:ali.balti19999@gmail.com">ali.balti19999@gmail.com</a> ·
-  <a href="https://portfolio.ali-balti19999.workers.dev">portfolio.ali-balti19999.workers.dev</a>
+  Looking for a junior mobile, backend or full-stack role in a product team.<br>
+  <a href="mailto:ali.balti19999@gmail.com">ali.balti19999@gmail.com</a>
 </p>
