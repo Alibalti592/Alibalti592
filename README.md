@@ -20,7 +20,7 @@ I build the mobile app, the REST API behind it and the pipeline that ships both,
 
 - Symfony 7.4 / PHP 8.3 REST API on PostgreSQL, React/TypeScript admin dashboard and one Flutter app for customers and couriers
 - JWT with refresh tokens rotated on every use; a delivery-status state machine; idempotent order creation (a double tap never creates two orders)
-- Photo load time cut from **0.40 s to 0.14 s** with a Cloudflare Worker serving images from R2
+- Uncached photo load time cut from **0.40 s to 0.14 s** with a Cloudflare Worker serving images from R2
 - **443 PHPUnit, 45 Playwright and 210 Flutter tests**, run by GitHub Actions on every pull request
 
 **Before:** freelance developer in the team behind **Muslim Connect**, a Flutter and Symfony app on [Google Play](https://play.google.com/store/apps/details?id=com.elh.app) (1,000+ downloads). I built the debt-instalment feature end to end: Symfony endpoint, Firebase Storage uploads, push notifications and the Flutter UI.
@@ -31,7 +31,7 @@ I build the mobile app, the REST API behind it and the pipeline that ships both,
 | --- | --- | --- | --- |
 | **Delivery Hassan** | Delivery platform: API, admin dashboard, customer & courier app (sole developer) | Symfony · PostgreSQL · React · Flutter | [deliveryhassan.tn](https://deliveryhassan.tn) |
 | **Muslim Connect** | Debt & instalment tracking app, team project (1,000+ downloads) | Flutter · Symfony · MySQL · Firebase | [Google Play](https://play.google.com/store/apps/details?id=com.elh.app) |
-| **Avocat-Connect** | Lawyer search app with OTP sign-in and map search | React Native (Expo) · Symfony | — |
+| **Avocat-Connect** | Lawyer search app with OTP sign-in and map search | React Native (Expo) · Symfony | [GitHub](https://github.com/Alibalti592/Avocat-Connect) |
 
 ## Stack
 
